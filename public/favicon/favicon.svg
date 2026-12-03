@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="AOD">
+  <defs>
+    <linearGradient id="aod-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#64ffda" />
+      <stop offset="100%" stop-color="#7c9bff" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="#090e1a" />
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="none" stroke="url(#aod-grad)" stroke-width="2" stroke-opacity="0.45" />
+  <text x="50%" y="54%" dominant-baseline="middle" text-anchor="middle" fill="url(#aod-grad)" font-family="Poppins, system-ui, sans-serif" font-weight="800" font-size="22" letter-spacing="1">AOD</text>
+</svg>

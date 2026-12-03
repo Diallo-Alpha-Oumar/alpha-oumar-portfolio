@@ -1,467 +1,90 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Alpha Oumar Diallo | Développeur Fullstack</title>
-  <meta name="description" content="Portfolio d'Alpha Oumar Diallo, étudiant en L3 Informatique à l'Université de Labé et développeur Fullstack. Applications web et mobiles modernes pensées pour l'Afrique." />
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Alpha Oumar DIALLO | Développeur Full-Stack Web &amp; Mobile</title>
+    <meta
+      name="description"
+      content="Portfolio d'Alpha Oumar DIALLO, étudiant en Licence 3 Informatique à l'Université de Labé et développeur Full-Stack Web & Mobile spécialisé dans la conception de solutions numériques et applications métier."
+    />
+    <meta name="author" content="Alpha Oumar DIALLO" />
+    <link rel="canonical" href="https://diallo-alpha-oumar.github.io/alpha-oumar-portfolio/" />
 
-  <!-- Google Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="fr_FR" />
+    <meta property="og:title" content="Alpha Oumar DIALLO | Développeur Full-Stack Web & Mobile" />
+    <meta
+      property="og:description"
+      content="Conception de solutions numériques et applications métier web et mobiles : CaissePRO, UL Éval360, Bienvenue-Shop, GuinéeTâche et TransitGn."
+    />
+    <meta property="og:url" content="https://diallo-alpha-oumar.github.io/alpha-oumar-portfolio/" />
+    <meta
+      property="og:image"
+      content="https://diallo-alpha-oumar.github.io/alpha-oumar-portfolio/images/profile-avatar.jpg"
+    />
 
-  <!-- Icons -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Alpha Oumar DIALLO | Développeur Full-Stack Web & Mobile" />
+    <meta
+      name="twitter:description"
+      content="Développeur Full-Stack Web & Mobile — Conception de solutions numériques et applications métier."
+    />
+    <meta
+      name="twitter:image"
+      content="https://diallo-alpha-oumar.github.io/alpha-oumar-portfolio/images/profile-avatar.jpg"
+    />
 
-  <link rel="icon" href="https://placehold.co/32x32/0a192f/64ffda?text=AD" type="image/png" />
-  <link rel="stylesheet" href="style.css" />
-</head>
-<body>
+    <!-- Favicon & Fonts -->
+    <link rel="icon" type="image/svg+xml" href="%BASE_URL%favicon/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;1,500;1,600&family=Poppins:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
 
-  <!-- ===== Loader ===== -->
-  <div class="loader" id="loader">
-    <div class="loader-text">AOD<span>.</span></div>
-  </div>
+    <!-- Données structurées Schema.org -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Alpha Oumar DIALLO",
+        "jobTitle": "Développeur Full-Stack Web & Mobile",
+        "url": "https://diallo-alpha-oumar.github.io/alpha-oumar-portfolio/",
+        "image": "https://diallo-alpha-oumar.github.io/alpha-oumar-portfolio/images/profile-avatar.jpg",
+        "email": "mailto:aalphaoumar91@gmail.com",
+        "telephone": "+224622371788",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Labé",
+          "addressCountry": "GN"
+        },
+        "alumniOf": {
+          "@type": "CollegeOrUniversity",
+          "name": "Université de Labé"
+        },
+        "sameAs": ["https://github.com/Diallo-Alpha-Oumar"]
+      }
+    </script>
 
-  <!-- ===== Particles background (hero) ===== -->
-  <canvas id="particles"></canvas>
-
-  <!-- ===== Navbar ===== -->
-  <header class="navbar" id="navbar">
-    <nav class="nav container">
-      <a href="#home" class="logo">A<span>O</span>D</a>
-
-      <ul class="nav-links" id="navLinks">
-        <li><a href="#home" class="nav-link active-link">Accueil</a></li>
-        <li><a href="#about-text" class="nav-link">À propos</a></li>
-        <li><a href="#skills" class="nav-link">Compétences</a></li>
-        <li><a href="#projects" class="nav-link">Projets</a></li>
-        <li><a href="#contact" class="nav-link">Contact</a></li>
-      </ul>
-
-      <a href="#contact" class="btn btn-primary nav-cta">Me contacter</a>
-
-      <button class="burger" id="burger" aria-label="Ouvrir le menu">
-        <span></span><span></span><span></span>
-      </button>
-    </nav>
-  </header>
-
-  <!-- ===== HERO ===== -->
-  <section class="hero" id="home">
-    <div class="aurora" aria-hidden="true">
-      <div class="aurora-blob a1"></div>
-      <div class="aurora-blob a2"></div>
-      <div class="aurora-blob a3"></div>
-    </div>
-
-    <div class="container hero-grid">
-      <div class="hero-text fade-in">
-        <span class="badge">
-          <span class="pulse-dot"></span> Disponible pour de nouveaux projets
-        </span>
-
-        <p class="hero-hello" style="margin-top: 1.4rem;">Bonjour, je suis</p>
-        <h1 class="hero-name">Alpha Oumar Diallo</h1>
-        <h2 class="hero-typewriter">
-          <span id="typewriter"></span><span class="cursor">|</span>
-        </h2>
-        <p class="hero-desc">
-          Je conçois des <strong>applications web et mobiles</strong> rapides, élégantes et pensées
-          pour durer. Étudiant en L3 Informatique à l'Université de Labé, je transforme des idées
-          ambitieuses en produits numériques <strong>adaptés au contexte africain</strong>.
-        </p>
-
-        <div class="hero-actions">
-          <a href="#projects" class="btn btn-primary">
-            <i class="fa-solid fa-diagram-project"></i> Voir mes projets
-          </a>
-          <div class="cv-dropdown" id="cvDropdown">
-            <button type="button" class="btn btn-outline cv-dropdown-toggle" id="cvDropdownToggle">
-              <i class="fa-solid fa-eye"></i> Voir CV <i class="fa-solid fa-chevron-down cv-dropdown-arrow"></i>
-            </button>
-            <div class="cv-dropdown-menu">
-              <a href="img/CV-Alpha-Oumar-Diallo.pdf" target="_blank" rel="noopener">
-                <i class="fa-solid fa-eye"></i> Voir dans un nouvel onglet
-              </a>
-              <a href="img/CV-Alpha-Oumar-Diallo.pdf" download="CV-Alpha-Oumar-Diallo.pdf">
-                <i class="fa-solid fa-download"></i> Télécharger CV
-              </a>
-            </div>
-          </div>
-        </div>
-
-        <div class="hero-socials">
-          <a href="https://github.com/" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
-          <a href="https://linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
-          <a href="mailto:aalphaoumar91@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
-        </div>
-      </div>
-
-      <div class="hero-image fade-in">
-        <div class="hero-float-chip chip-1"><i class="fa-solid fa-code"></i> Full-Stack Developer</div>
-        <div class="avatar-ring">
-          <img src="img/profile-avatar.jpg" alt="Photo de profil d'Alpha Oumar Diallo" />
-        </div>
-        <div class="hero-float-chip chip-2"><i class="fa-solid fa-rocket"></i> 3+ Projets livrés</div>
-      </div>
-    </div>
-
-    <!-- ===== À PROPOS (fusionné avec l'accueil) ===== -->
-    <div class="container about-content" id="about-text">
-      <span class="eyebrow"><span class="dash"></span>01. À propos</span>
-      <h2 class="section-title fade-in">Derrière le code, une histoire</h2>
-      <p class="section-subtitle fade-in">Mon parcours, ma vision et ce qui me pousse à créer</p>
-
-      <div class="about-layout">
-        <div class="about-text fade-in">
-          <p class="about-lede">
-            Tout a commencé par une question simple : comment le code peut-il vraiment changer une vie ?
-          </p>
-          <p>
-            Je m'appelle <strong>Alpha Oumar Diallo</strong>, étudiant en
-            <strong>Licence 3 Informatique</strong> à l'<strong>Université de Labé</strong>, en Guinée.
-            Ce qui m'a attiré vers le développement, ce n'est pas la technologie pour elle-même, mais
-            sa capacité à résoudre des problèmes concrets — et j'ai vite orienté mon parcours vers le
-            <strong>fullstack</strong> pour pouvoir porter une idée du premier croquis jusqu'au produit fini.
-          </p>
-          <p>
-            Je conçois des <strong>solutions numériques adaptées au contexte africain</strong> : des
-            plateformes qui répondent à des besoins concrets, comme faciliter le commerce agricole ou
-            fluidifier la mobilité urbaine. J'aime transformer un problème du quotidien en une
-            expérience web et mobile fonctionnelle, accessible et soignée dans le moindre détail.
-          </p>
-          <p>
-            Curieux et rigoureux, j'apprends chaque jour de nouvelles technologies pour construire des
-            applications robustes, du frontend jusqu'à la base de données — avec une exigence : que le
-            résultat final soit à la hauteur de l'ambition du projet.
-          </p>
-
-          <div class="about-stats">
-            <div class="about-stat">
-              <span class="about-stat-number" data-count="3">0</span>
-              <span class="about-stat-label">Projets réalisés</span>
-            </div>
-            <div class="about-stat">
-              <span class="about-stat-number" data-count="8">0</span>
-              <span class="about-stat-label">Technologies maîtrisées</span>
-            </div>
-            <div class="about-stat">
-              <span class="about-stat-number">L3</span>
-              <span class="about-stat-label">Niveau d'études</span>
-            </div>
-          </div>
-        </div>
-
-        <aside class="about-card fade-in">
-          <div class="about-card-photo">
-            <img src="img/profile-about.jpg" alt="Alpha Oumar Diallo" />
-            <div>
-              <h3>Alpha Oumar Diallo</h3>
-              <span>Développeur Fullstack</span>
-            </div>
-          </div>
-          <ul class="about-card-list">
-            <li>
-              <span class="icon-box"><i class="fa-solid fa-graduation-cap"></i></span>
-              <div>
-                <span class="about-card-label">Formation</span>
-                <span class="about-card-value">L3 Informatique — Université de Labé</span>
-              </div>
-            </li>
-            <li>
-              <span class="icon-box"><i class="fa-solid fa-location-dot"></i></span>
-              <div>
-                <span class="about-card-label">Localisation</span>
-                <span class="about-card-value">Labé, Guinée</span>
-              </div>
-            </li>
-            <li>
-              <span class="icon-box"><i class="fa-solid fa-code"></i></span>
-              <div>
-                <span class="about-card-label">Rôle</span>
-                <span class="about-card-value">Développeur Fullstack</span>
-              </div>
-            </li>
-            <li>
-              <span class="icon-box"><i class="fa-solid fa-language"></i></span>
-              <div>
-                <span class="about-card-label">Langues</span>
-                <span class="about-card-value">Français, Poular, Anglais</span>
-              </div>
-            </li>
-          </ul>
-          <a href="#contact" class="btn btn-primary about-card-cta">
-            <i class="fa-solid fa-paper-plane"></i> Discutons de votre projet
-          </a>
-        </aside>
-      </div>
-    </div>
-
-    <a href="#skills" class="scroll-down" aria-label="Défiler vers le bas">
-      Scroll <i class="fa-solid fa-chevron-down"></i>
-    </a>
-  </section>
-
-  <!-- ===== SKILLS ===== -->
-  <section class="skills" id="skills">
-    <div class="container">
-      <span class="eyebrow"><span class="dash"></span>02. Compétences</span>
-      <h2 class="section-title fade-in">Ma boîte à outils</h2>
-      <p class="section-subtitle fade-in">Les technologies que j'utilise pour donner vie à mes idées, du design à la mise en production</p>
-
-      <div class="skills-grid">
-        <div class="skill-card fade-in">
-          <h3 class="skills-col-title"><span class="icon-box"><i class="fa-solid fa-laptop-code"></i></span> Frontend</h3>
-
-          <div class="skill-bar">
-            <div class="skill-info"><i class="fa-brands fa-html5"></i><span>HTML5</span><span class="skill-percent">90%</span></div>
-            <div class="skill-track"><div class="skill-fill" data-percent="90"></div></div>
-          </div>
-          <div class="skill-bar">
-            <div class="skill-info"><i class="fa-brands fa-css3-alt"></i><span>CSS3</span><span class="skill-percent">85%</span></div>
-            <div class="skill-track"><div class="skill-fill" data-percent="85"></div></div>
-          </div>
-          <div class="skill-bar">
-            <div class="skill-info"><i class="fa-brands fa-js"></i><span>JavaScript</span><span class="skill-percent">80%</span></div>
-            <div class="skill-track"><div class="skill-fill" data-percent="80"></div></div>
-          </div>
-          <div class="skill-bar">
-            <div class="skill-info"><i class="fa-brands fa-react"></i><span>React</span><span class="skill-percent">75%</span></div>
-            <div class="skill-track"><div class="skill-fill" data-percent="75"></div></div>
-          </div>
-        </div>
-
-        <div class="skill-card fade-in">
-          <h3 class="skills-col-title"><span class="icon-box"><i class="fa-solid fa-server"></i></span> Backend</h3>
-
-          <div class="skill-bar">
-            <div class="skill-info"><i class="fa-brands fa-node-js"></i><span>Node.js</span><span class="skill-percent">75%</span></div>
-            <div class="skill-track"><div class="skill-fill" data-percent="75"></div></div>
-          </div>
-          <div class="skill-bar">
-            <div class="skill-info"><i class="fa-solid fa-database"></i><span>MySQL</span><span class="skill-percent">70%</span></div>
-            <div class="skill-track"><div class="skill-fill" data-percent="70"></div></div>
-          </div>
-          <div class="skill-bar">
-            <div class="skill-info"><i class="fa-solid fa-leaf"></i><span>MongoDB</span><span class="skill-percent">65%</span></div>
-            <div class="skill-track"><div class="skill-fill" data-percent="65"></div></div>
-          </div>
-          <div class="skill-bar">
-            <div class="skill-info"><i class="fa-brands fa-git-alt"></i><span>Git / GitHub</span><span class="skill-percent">85%</span></div>
-            <div class="skill-track"><div class="skill-fill" data-percent="85"></div></div>
-          </div>
-        </div>
-      </div>
-
-      <div class="tools-row fade-in">
-        <p class="tools-row-title">Outils & méthodes du quotidien</p>
-        <div class="tools-pills">
-          <span class="tool-pill"><i class="fa-solid fa-code-branch"></i> Git & GitHub</span>
-          <span class="tool-pill"><i class="fa-brands fa-figma"></i> Figma</span>
-          <span class="tool-pill"><i class="fa-solid fa-terminal"></i> VS Code</span>
-          <span class="tool-pill"><i class="fa-solid fa-paper-plane"></i> Postman</span>
-          <span class="tool-pill"><i class="fa-brands fa-npm"></i> npm</span>
-          <span class="tool-pill"><i class="fa-solid fa-mobile-screen"></i> Responsive Design</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===== PROJECTS ===== -->
-  <section class="projects" id="projects">
-    <div class="container">
-      <span class="eyebrow"><span class="dash"></span>03. Projets</span>
-      <h2 class="section-title fade-in">Réalisations sélectionnées</h2>
-      <p class="section-subtitle fade-in">Des idées transformées en produits fonctionnels, pensés pour de vrais usages</p>
-
-      <div class="projects-grid">
-
-        <!-- Projet 1 -->
-        <article class="project-card fade-in">
-          <div class="project-image">
-            <span class="project-category">Web App</span>
-            <img src="https://placehold.co/600x400/0d1424/64ffda?text=AgroTech" alt="Aperçu du projet AgroTech" />
-            <div class="project-overlay">
-              <a href="#" target="_blank" rel="noopener" aria-label="Voir le projet AgroTech"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-              <a href="#" target="_blank" rel="noopener" aria-label="Code source AgroTech sur GitHub"><i class="fa-brands fa-github"></i></a>
-            </div>
-          </div>
-          <div class="project-body">
-            <h3>AgroTech</h3>
-            <p>
-              Plateforme web de marché agricole en ligne connectant producteurs et acheteurs en Guinée.
-              Les agriculteurs publient leurs récoltes (piment, mangue, pomme de terre…) et les acheteurs
-              commandent directement, sans intermédiaire.
-            </p>
-            <div class="project-tags">
-              <span><i class="fa-brands fa-react"></i>React</span>
-              <span><i class="fa-brands fa-node-js"></i>Node.js</span>
-              <span><i class="fa-solid fa-leaf"></i>MongoDB</span>
-              <span>Express</span>
-            </div>
-            <div class="project-actions">
-              <a href="#" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Voir le projet</a>
-              <a href="#" target="_blank" rel="noopener" class="btn btn-outline btn-sm"><i class="fa-brands fa-github"></i> Code</a>
-            </div>
-          </div>
-        </article>
-
-        <!-- Projet 2 -->
-        <article class="project-card fade-in">
-          <div class="project-image">
-            <span class="project-category">Mobile</span>
-            <img src="https://placehold.co/600x400/0d1424/64ffda?text=TransitGn" alt="Aperçu du projet TransitGn" />
-            <div class="project-overlay">
-              <a href="#" target="_blank" rel="noopener" aria-label="Voir le projet TransitGn"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-              <a href="#" target="_blank" rel="noopener" aria-label="Code source TransitGn sur GitHub"><i class="fa-brands fa-github"></i></a>
-            </div>
-          </div>
-          <div class="project-body">
-            <h3>TransitGn</h3>
-            <p>
-              Application mobile de gestion du transport urbain en Guinée. Suivi des lignes, horaires et
-              réservations en temps réel pour rendre les déplacements en ville plus simples et plus fiables.
-            </p>
-            <div class="project-tags">
-              <span>HTML</span><span>CSS</span><span>JavaScript</span>
-              <span><i class="fa-solid fa-database"></i>MySQL</span>
-            </div>
-            <div class="project-actions">
-              <a href="#" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Voir le projet</a>
-              <a href="#" target="_blank" rel="noopener" class="btn btn-outline btn-sm"><i class="fa-brands fa-github"></i> Code</a>
-            </div>
-          </div>
-        </article>
-
-        <!-- Projet 3 -->
-        <article class="project-card fade-in">
-          <div class="project-image">
-            <span class="project-category">Application Web Full Stack</span>
-            <img src="img/guinetache.png" onerror="this.onerror=null;this.src='https://placehold.co/600x400/0d1424/64ffda?text=GuineTache';" alt="Aperçu du projet GuineTache" />
-            <div class="project-overlay">
-              <a href="#" target="_blank" rel="noopener" aria-label="Voir le projet GuineTache"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-              <a href="#" target="_blank" rel="noopener" aria-label="Code source GuineTache sur GitHub"><i class="fa-brands fa-github"></i></a>
-            </div>
-          </div>
-          <div class="project-body">
-            <h3>GuineTache</h3>
-            <p>
-              Une application moderne de gestion de tâches permettant aux utilisateurs de créer,
-              organiser, suivre et gérer efficacement leurs activités quotidiennes grâce à un
-              tableau de bord intuitif et sécurisé.
-            </p>
-            <div class="project-tags">
-              <span><i class="fa-brands fa-react"></i>React</span>
-              <span>Vite</span>
-              <span><i class="fa-brands fa-node-js"></i>Node.js</span>
-              <span>Express.js</span>
-              <span><i class="fa-solid fa-leaf"></i>MongoDB</span>
-              <span>JWT</span>
-            </div>
-            <div class="project-actions">
-              <a href="#" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Voir le projet</a>
-              <a href="#" target="_blank" rel="noopener" class="btn btn-outline btn-sm"><i class="fa-brands fa-github"></i> Code</a>
-            </div>
-          </div>
-        </article>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- ===== CONTACT ===== -->
-  <section class="contact" id="contact">
-    <div class="container">
-      <span class="eyebrow"><span class="dash"></span>04. Contact</span>
-      <h2 class="section-title fade-in">Un projet en tête ?</h2>
-      <p class="section-subtitle fade-in">Parlons-en. Je réponds généralement sous 24 à 48 heures.</p>
-
-      <div class="contact-grid">
-        <div class="contact-info fade-in">
-          <div class="contact-info-item">
-            <span class="icon-box"><i class="fa-solid fa-envelope"></i></span>
-            <div>
-              <h4>Email</h4>
-              <a href="mailto:aalphaoumar91@gmail.com">aalphaoumar91@gmail.com</a>
-            </div>
-          </div>
-          <div class="contact-info-item">
-            <span class="icon-box"><i class="fa-solid fa-location-dot"></i></span>
-            <div>
-              <h4>Localisation</h4>
-              <p>Labé, Guinée</p>
-            </div>
-          </div>
-          <div class="contact-info-item">
-            <span class="icon-box"><i class="fa-solid fa-clock"></i></span>
-            <div>
-              <h4>Disponibilité</h4>
-              <p>Ouvert aux missions freelance & stages</p>
-            </div>
-          </div>
-
-          <div class="contact-socials">
-            <a href="https://github.com/" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
-            <a href="https://linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
-            <a href="mailto:aalphaoumar91@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
-          </div>
-        </div>
-
-        <form class="contact-form fade-in" id="contactForm" novalidate>
-          <div class="form-group" data-field="name">
-            <input type="text" id="name" name="name" placeholder=" " required />
-            <label for="name">Votre nom</label>
-            <span class="form-error">Merci d'indiquer votre nom.</span>
-          </div>
-          <div class="form-group" data-field="email">
-            <input type="email" id="email" name="email" placeholder=" " required />
-            <label for="email">Votre email</label>
-            <span class="form-error">Merci d'indiquer un email valide.</span>
-          </div>
-          <div class="form-group" data-field="message">
-            <textarea id="message" name="message" rows="6" placeholder=" " required></textarea>
-            <label for="message">Votre message</label>
-            <span class="form-error">Merci de décrire brièvement votre projet.</span>
-          </div>
-          <button type="submit" class="btn btn-primary form-submit" id="formSubmit">
-            <span class="btn-label">Envoyer le message</span> <i class="fa-solid fa-paper-plane"></i>
-          </button>
-          <p class="form-status" id="formStatus" role="status"></p>
-        </form>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===== FOOTER ===== -->
-  <footer class="footer">
-    <div class="container footer-top">
-      <div class="footer-brand">
-        <a href="#home" class="logo">A<span>O</span>D</a>
-        <p class="footer-tagline">« Le bon code ne se contente pas de fonctionner : il résout un vrai problème, avec élégance. »</p>
-      </div>
-
-      <div class="footer-contact">
-        <div class="footer-socials">
-          <a href="https://github.com/" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
-          <a href="https://linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
-          <a href="mailto:aalphaoumar91@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
-        </div>
-      </div>
-    </div>
-
-    <div class="container footer-bottom">
-      <p>Conçu et développé par <strong style="color: var(--text);">Alpha Oumar Diallo</strong></p>
-      <p class="footer-year">&copy; 2024 Alpha Oumar Diallo. Tous droits réservés.</p>
-    </div>
-  </footer>
-
-  <!-- ===== Back to top ===== -->
-  <a href="#home" class="back-to-top" id="backToTop" aria-label="Retour en haut">
-    <i class="fa-solid fa-arrow-up"></i>
-  </a>
-
-  <script src="script.js"></script>
-</body>
+    <!-- Initialisation synchrone du thème sans flash -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('aod-portfolio-theme');
+          var theme = saved === 'light' || saved === 'dark' ? saved : 'dark';
+          document.documentElement.setAttribute('data-theme', theme);
+        } catch (e) {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
 </html>
