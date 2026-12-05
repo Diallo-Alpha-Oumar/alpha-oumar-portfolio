@@ -268,12 +268,18 @@ textarea:focus-visible {
   padding: 1.4rem 0;
 }
 .navbar.scrolled {
-  background: var(--bg-navbar-scrolled);
-  backdrop-filter: blur(16px) saturate(140%);
-  -webkit-backdrop-filter: blur(16px) saturate(140%);
   border-bottom: 1px solid var(--border-subtle);
   box-shadow: 0 10px 40px -20px var(--shadow);
   padding: 0.85rem 0;
+}
+.navbar.scrolled::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: var(--bg-navbar-scrolled);
+  backdrop-filter: blur(16px) saturate(140%);
+  -webkit-backdrop-filter: blur(16px) saturate(140%);
+  z-index: -1;
 }
 .nav {
   display: flex;
@@ -1531,6 +1537,7 @@ section {
 .contact-info-item p {
   color: var(--text-muted);
   transition: color var(--transition-fast);
+  overflow-wrap: anywhere;
 }
 .contact-info-item a:hover {
   color: var(--accent);

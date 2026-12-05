@@ -31,6 +31,8 @@ jobs:
         run: npm ci
 
       - name: Build production bundle
+        env:
+          VITE_BASE_PATH: /alpha-oumar-portfolio/
         run: npm run build
 
       - name: Upload artifact

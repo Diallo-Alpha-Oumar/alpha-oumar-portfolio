@@ -134,35 +134,6 @@ export const projects = [
     githubUrl: '',
     demoUrl: '',
   },
-  {
-    id: 'transitgn',
-    title: 'TransitGn',
-    category: 'Mobile',
-    filterGroup: 'mobile',
-    status: 'Application mobile',
-    shortDescription:
-      'Application mobile de gestion du transport urbain en Guinée. Suivi des lignes, horaires et réservations en temps réel pour rendre les déplacements en ville plus simples et plus fiables.',
-    technologies: ['HTML', 'CSS', 'JavaScript', 'MySQL'],
-    features: [
-      'Suivi des lignes de transport urbain',
-      'Consultation des horaires',
-      'Réservations en temps réel',
-      'Gestion du transport urbain en Guinée',
-    ],
-    details: {
-      context:
-        'Projet dédié à la mobilité urbaine en Guinée afin de simplifier l’organisation des déplacements quotidiens en ville.',
-      problem:
-        'Le manque d’information centralisée sur les lignes, les horaires et la disponibilité des trajets complique les déplacements urbains.',
-      solution:
-        'Conception d’une application mobile réunissant le suivi des lignes, la consultation des horaires et les réservations en temps réel.',
-      architecture:
-        'Interface mobile développée en HTML, CSS et JavaScript reliée à une base de données relationnelle MySQL.',
-    },
-    image: '',
-    githubUrl: '',
-    demoUrl: '',
-  },
 ];
 
 /**
@@ -183,5 +154,4 @@ export const projectFilters = [
   { id: 'all', label: 'Tous' },
   { id: 'saas', label: 'SaaS / POS' },
   { id: 'web', label: 'Web & Plateformes' },
-  { id: 'mobile', label: 'Mobile' },
 ];
