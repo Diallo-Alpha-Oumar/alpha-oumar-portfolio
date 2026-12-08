@@ -1049,6 +1049,8 @@ section {
   aspect-ratio: auto;
   min-height: 300px;
   height: 100%;
+  border-bottom: none;
+  border-right: 1px solid var(--border-subtle);
 }
 .project-card {
   position: relative;
@@ -1072,23 +1074,26 @@ section {
 .project-image {
   position: relative;
   overflow: hidden;
-  aspect-ratio: 3 / 2;
+  aspect-ratio: 4 / 3;
+  padding: 0.75rem;
   background:
-    radial-gradient(circle at 20% 20%, rgba(100, 255, 218, 0.16), transparent 55%),
-    radial-gradient(circle at 85% 80%, rgba(124, 155, 255, 0.18), transparent 55%),
+    radial-gradient(circle at 20% 20%, rgba(100, 255, 218, 0.14), transparent 55%),
+    radial-gradient(circle at 85% 80%, rgba(124, 155, 255, 0.16), transparent 55%),
     var(--bg-2);
   display: flex;
   align-items: center;
   justify-content: center;
+  border-bottom: 1px solid var(--border-subtle);
 }
 .project-image img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
+  border-radius: var(--radius-sm);
   transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
 }
 .project-card:hover .project-image img {
-  transform: scale(1.06);
+  transform: scale(1.03);
 }
 .project-preview-fallback {
   position: relative;
@@ -1172,11 +1177,25 @@ section {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 0.75rem;
-  margin-bottom: 0.55rem;
+  flex-wrap: wrap;
+  gap: 0.55rem 0.75rem;
+  margin-bottom: 0.75rem;
+}
+.project-category-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.32rem 0.8rem;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--btn-primary-text);
+  background: var(--accent-gradient);
+  border-radius: var(--radius-full);
 }
 .project-status {
-  font-size: 0.75rem;
+  font-size: 0.76rem;
   font-weight: 600;
   color: var(--accent);
 }
@@ -1286,11 +1305,12 @@ section {
   position: absolute;
   top: 1.25rem;
   right: 1.25rem;
+  z-index: 5;
   width: 38px;
   height: 38px;
   border-radius: 50%;
   border: 1px solid var(--border-subtle);
-  background: var(--bg-glass);
+  background: var(--bg-glass-strong);
   color: var(--text);
   display: flex;
   align-items: center;
@@ -1301,6 +1321,24 @@ section {
 .modal-close:hover {
   border-color: var(--border-accent);
   color: var(--accent);
+}
+.modal-preview {
+  margin-bottom: 1.5rem;
+  padding: 0.75rem;
+  border-radius: var(--radius-md);
+  background:
+    radial-gradient(circle at 20% 20%, rgba(100, 255, 218, 0.12), transparent 55%),
+    radial-gradient(circle at 85% 80%, rgba(124, 155, 255, 0.14), transparent 55%),
+    var(--bg-2);
+  border: 1px solid var(--border-subtle);
+}
+.modal-preview img {
+  width: 100%;
+  height: auto;
+  max-height: 410px;
+  object-fit: contain;
+  margin: 0 auto;
+  border-radius: var(--radius-sm);
 }
 .modal-header {
   padding-right: 2.5rem;

@@ -1,9 +1,11 @@
-import { useEffect } from 'react';
+import { useEffect, useState } from 'react';
 import { ArrowUpRight, CheckCircle2, X } from 'lucide-react';
 import { Button } from './Button';
 import { GithubIcon } from './SocialIcons';
 
 export function ProjectModal({ project, onClose }) {
+  const [failedSrc, setFailedSrc] = useState('');
+
   useEffect(() => {
     if (!project) return undefined;
 
@@ -23,6 +25,8 @@ export function ProjectModal({ project, onClose }) {
 
   if (!project) return null;
 
+  const hasValidImage = Boolean(project.image) && failedSrc !== project.image;
+
   return (
     <div
       className="modal-backdrop"
@@ -40,6 +44,19 @@ export function ProjectModal({ project, onClose }) {
         >
           <X size={18} />
         </button>
+
+        {hasValidImage && (
+          <div className="modal-preview">
+            <img
+              src={project.image}
+              alt={`Aperçu complet de ${project.title}`}
+              width={project.imageWidth || 500}
+              height={project.imageHeight || 345}
+              decoding="async"
+              onError={() => setFailedSrc(project.image)}
+            />
+          </div>
+        )}
 
         <header className="modal-header">
           <span className="modal-category">{project.category}</span>

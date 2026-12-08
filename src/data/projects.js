@@ -1,11 +1,14 @@
+const BASE = import.meta.env.BASE_URL;
+
 /**
  * Projets principaux du portfolio.
- * Renseignez `image`, `githubUrl` et `demoUrl` dès que les captures et liens publics sont disponibles.
+ * Les chemins d'images utilisent `BASE` (`import.meta.env.BASE_URL`) pour fonctionner
+ * aussi bien en local, sur Render (/) que sur GitHub Pages (/alpha-oumar-portfolio/).
  */
 export const projects = [
   {
     id: 'caissepro',
-    title: 'CaissePRO',
+    title: 'CAISSEPRO',
     category: 'SaaS / Gestion commerciale / POS',
     filterGroup: 'saas',
     status: 'Application métier développée',
@@ -34,7 +37,9 @@ export const projects = [
       architecture:
         'Interface React 19 propulsée par Next.js 16, gestion d’état client via Zustand, couche d’accès aux données typée avec Prisma sur base SQLite et capacités hors connexion PWA.',
     },
-    image: '',
+    image: `${BASE}images/projects/caissepro.webp`,
+    imageWidth: 501,
+    imageHeight: 345,
     githubUrl: '',
     demoUrl: '',
   },
@@ -66,7 +71,9 @@ export const projects = [
       architecture:
         'Frontend React structuré par rôles, API REST Node.js / Express.js avec contrôle des permissions et base relationnelle PostgreSQL pour l’intégrité des données académiques.',
     },
-    image: '',
+    image: `${BASE}images/projects/ul-eval360.webp`,
+    imageWidth: 499,
+    imageHeight: 345,
     githubUrl: '',
     demoUrl: '',
   },
@@ -98,7 +105,9 @@ export const projects = [
       architecture:
         'Interface React connectée à un backend Node.js / Express.js et une base MongoDB adaptée aux catalogues de produits avec variantes.',
     },
-    image: '',
+    image: `${BASE}images/projects/bienvenue-shop.webp`,
+    imageWidth: 346,
+    imageHeight: 297,
     githubUrl: '',
     demoUrl: '',
   },
@@ -108,7 +117,6 @@ export const projects = [
     category: 'Productivité / Gestion de projets',
     filterGroup: 'web',
     status: 'Application Web Full Stack',
-    filterNote: 'Productivité',
     shortDescription:
       'Application de gestion des tâches et d’organisation du travail permettant de piloter projets et activités quotidiennes sur un tableau de bord sécurisé.',
     technologies: ['React', 'Vite', 'Node.js', 'Express.js', 'MongoDB', 'JWT'],
@@ -130,7 +138,40 @@ export const projects = [
       architecture:
         'SPA React + Vite communicant avec une API REST Node.js / Express.js sécurisée par jetons JWT et persistée sur MongoDB.',
     },
-    image: '',
+    image: `${BASE}images/projects/guineetache.webp`,
+    imageWidth: 314,
+    imageHeight: 297,
+    githubUrl: '',
+    demoUrl: '',
+  },
+  {
+    id: 'transitgn',
+    title: 'TransitGN',
+    category: 'Transport / Réservation en ligne',
+    filterGroup: 'mobile',
+    status: 'Application développée',
+    shortDescription:
+      'Plateforme de gestion du transport et de réservation de billets en Guinée permettant le suivi des lignes, la consultation des horaires et la réservation en ligne.',
+    technologies: ['HTML', 'CSS', 'JavaScript', 'MySQL'],
+    features: [
+      'Réservation de billets en ligne',
+      'Suivi des lignes de transport',
+      'Consultation des horaires',
+      'Gestion des trajets et passagers',
+    ],
+    details: {
+      context:
+        'Projet dédié à la mobilité et au transport en Guinée pour faciliter l’organisation des déplacements et la réservation de trajets.',
+      problem:
+        'Le manque d’information centralisée sur les lignes, les horaires et les réservations complique l’organisation des voyages.',
+      solution:
+        'Conception d’une interface claire permettant de consulter les lignes et horaires et d’effectuer des réservations en ligne.',
+      architecture:
+        'Frontend structuré en HTML, CSS et JavaScript relié à une base de données relationnelle MySQL pour le suivi des trajets et réservations.',
+    },
+    image: `${BASE}images/projects/transitgn.webp`,
+    imageWidth: 333,
+    imageHeight: 298,
     githubUrl: '',
     demoUrl: '',
   },
@@ -154,4 +195,5 @@ export const projectFilters = [
   { id: 'all', label: 'Tous' },
   { id: 'saas', label: 'SaaS / POS' },
   { id: 'web', label: 'Web & Plateformes' },
+  { id: 'mobile', label: 'Transport & Mobile' },
 ];

@@ -42,8 +42,10 @@
     flex-direction: column;
   }
   .project-card--featured .project-image {
-    aspect-ratio: 3 / 2;
+    aspect-ratio: 4 / 3;
     min-height: 0;
+    border-right: none;
+    border-bottom: 1px solid var(--border-subtle);
   }
   .languages-grid {
     grid-template-columns: 1fr;

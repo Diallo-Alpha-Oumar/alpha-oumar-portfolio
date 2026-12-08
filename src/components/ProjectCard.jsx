@@ -15,14 +15,12 @@ export function ProjectCard({ project, delay = 0, featured = false, onOpenDetail
       delay={delay}
     >
       <div className="project-image">
-        <span className="project-category">{project.category}</span>
-
         {hasValidImage ? (
           <img
             src={project.image}
-            alt={`Aperçu de l'application ${project.title}`}
-            width={600}
-            height={400}
+            alt={`Interface du projet ${project.title}`}
+            width={project.imageWidth || 500}
+            height={project.imageHeight || 345}
             loading="lazy"
             decoding="async"
             onError={() => setImageError(true)}
@@ -33,7 +31,7 @@ export function ProjectCard({ project, delay = 0, featured = false, onOpenDetail
               <Layers size={26} />
             </div>
             <span className="project-preview-title">{project.title}</span>
-            <span className="project-preview-note">Capture d’écran à ajouter</span>
+            <span className="project-preview-note">Aperçu indisponible</span>
           </div>
         )}
 
@@ -65,6 +63,7 @@ export function ProjectCard({ project, delay = 0, featured = false, onOpenDetail
 
       <div className="project-body">
         <div className="project-meta-row">
+          <span className="project-category-pill">{project.category}</span>
           <span className="project-status">{project.status}</span>
         </div>
 
